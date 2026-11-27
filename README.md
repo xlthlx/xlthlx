@@ -1,6 +1,6 @@
 # Hi there 👋 my name is Serena.
 
-My job is Senior Software Engineer, and I have over 25 years of experience in the digital and IT industry.
+My job is Senior Software Engineer, and I have over 26 years of experience in the digital and IT industry.
 
 I started in 1998 by creating HTML pages and taking an ASP 3.0 course.
 In 1999, I completed my first website based on ASP 3.0, Access and HTML, and then worked as a Webmaster for some web agencies.
